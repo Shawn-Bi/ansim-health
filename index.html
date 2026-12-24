@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ansim Health | AI workflow software for mental health clinics serving Asian-language communities</title>
+  <meta name="description" content="Ansim Health builds AI workflow software for New York mental health clinics serving Asian-language communities, in English, Chinese and Korean, so every request for care has an owner and a next step.">
+  <meta name="theme-color" content="#0F4C5C">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ansim Health">
+  <meta property="og:title" content="Ansim Health">
+  <meta property="og:description" content="AI that lets therapists focus on people, so everyone seeking mental health care has a path to it, in English, Chinese or Korean.">
+  <meta property="og:url" content="https://xiaoenbi1987.github.io/ansim-health/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://xiaoenbi1987.github.io/ansim-health/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="crisis" role="region" aria-label="Crisis resources">
+      <p lang="en"><strong>In crisis?</strong> Call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline). If you are in immediate danger, call <a href="tel:911">911</a>.</p>
+      <p lang="zh-Hans">正处于危机中？请拨打或发短信至 <a href="tel:988">988</a>（自杀与危机生命线）。如果您正面临紧迫危险，请拨打 <a href="tel:911">911</a>。</p>
+      <!-- 待母语者校对 (Korean: pending native-speaker review) -->
+      <p lang="ko">위기 상황이신가요? <a href="tel:988">988</a>(자살 및 위기 상담 전화)로 전화하거나 문자를 보내세요. 당장 위험한 상황이라면 <a href="tel:911">911</a>에 전화하세요.</p>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="Ansim Health, back to top">
+          <img src="favicon.svg" alt="" width="28" height="28">
+          <span>Ansim Health</span>
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#problem" data-i18n="nav.problem">The problem</a></li>
+          <li><a href="#product" data-i18n="nav.product">For clinics</a></li>
+          <li><a href="#how" data-i18n="nav.how">How it works</a></li>
+          <li><a href="#roadmap" data-i18n="nav.roadmap">Roadmap</a></li>
+          <li><a href="#team" data-i18n="nav.team">Team</a></li>
+          <li><a href="#partner" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="nav-tools">
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+            <button type="button" data-lang="ko" aria-pressed="false" lang="ko">한국어</button>
+          </div>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">
+            <span class="sr-only" data-i18n="menu">Menu</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Ansim (안심) means “peace of mind” in Korean.</p>
+        <h1 data-i18n="hero.title">AI that lets therapists focus on people, so everyone seeking mental health care has a path to it, in English, Chinese or Korean.</h1>
+        <p class="lede" data-i18n="hero.sub">Ansim Health builds AI workflow software for mental health clinics that serve Asian-language communities, starting in New York City. We take repetitive work off your staff and make sure every request for care has an owner and a next step.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:shawn.bi@pursuit.org?subject=Ansim%20Health" data-i18n="hero.cta1">Talk to us</a>
+          <a class="btn btn-secondary" href="#product" data-i18n="hero.cta2">For clinics</a>
+        </div>
+        <ul class="facts">
+          <li data-i18n="hero.f1">B2B software for clinics. We don't run clinics or provide therapy, and we never compete with our customers.</li>
+          <li data-i18n="hero.f2">Early stage: working prototype, not yet piloted with a clinic.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="section" id="problem">
+      <div class="wrap">
+        <h2 data-i18n="problem.h">The problem</h2>
+        <div class="story">
+          <p class="story-lede" data-i18n="problem.p1">Picture someone in crisis who speaks only Chinese or Korean. They use the last of their strength to make one call, and hear: “We're full. We don't know how long the wait is. We'll call you when there's an opening.”</p>
+          <p data-i18n="problem.p2">No priority assessment, no transfer, no follow-up. Many will never make a second call. Those who do often hit ghost listings. Meanwhile, some therapists have open slots and no patients. The problem is not only too little supply: supply and demand never connect.</p>
+        </div>
+        <div class="stats">
+          <figure class="stat">
+            <p class="stat-num">~1%</p>
+            <figcaption><span data-i18n="stat1">of U.S. psychologists can provide services in Chinese.</span> <a class="cite" href="#src-1" data-i18n="stat1.src">APA [1]</a></figcaption>
+          </figure>
+          <figure class="stat">
+            <p class="stat-num">5.6%</p>
+            <figcaption><span data-i18n="stat2">of U.S. mental health facilities offered services in any Asian language in 2024.</span> <a class="cite" href="#src-2" data-i18n="stat2.src">RAND [2]</a></figcaption>
+          </figure>
+          <figure class="stat">
+            <p class="stat-num">86%</p>
+            <figcaption><span data-i18n="stat3">of in-network mental health providers called in a 2023 New York Attorney General survey were “ghosts”: unreachable, not in network, or not accepting new patients.</span> <a class="cite" href="#src-3" data-i18n="stat3.src">NY Attorney General [3]</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section section-alt" id="values">
+      <div class="wrap">
+        <h2 data-i18n="values.h">Our values</h2>
+        <ol class="values">
+          <li>
+            <h3 data-i18n="v1.t">“We're full” is never the end.</h3>
+            <p data-i18n="v1.d">Whichever channel or clinic someone reaches, the request gets an owner and a next step.</p>
+          </li>
+          <li>
+            <h3 data-i18n="v2.t">One call is enough.</h3>
+            <p data-i18n="v2.d">People in crisis may only manage one call. So the clinic makes the referral, instead of the patient calling one place after another.</p>
+          </li>
+          <li>
+            <h3 data-i18n="v3.t">People decide, AI does the repetitive work.</h3>
+            <p data-i18n="v3.d">Licensed clinicians make every clinical decision. AI handles answering, summarizing, routing and reminders.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Product -->
+    <section class="section" id="product">
+      <div class="wrap">
+        <h2 data-i18n="product.h">What we do for clinics</h2>
+        <p class="section-lede" data-i18n="product.lede">Six capabilities that cut admin work, raise the quality of care and catch every request. Our working prototype covers two of them today; the rest are our next build.</p>
+        <div class="cards">
+          <article class="card">
+            <span class="badge badge-dev" data-i18n="status.dev">In development</span>
+            <h3><span class="num">1</span> <span data-i18n="c1.t">24/7 multilingual AI front desk</span></h3>
+            <p data-i18n="c1.d">Answers calls and texts in English, Chinese and Korean; books, reschedules, cancels and sends reminders; answers billing questions; collects patient and insurance information in advance and syncs it to your EHR. Any sign of crisis goes to your staff immediately. Built with HIPAA in mind.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-proto" data-i18n="status.proto">Prototype</span>
+            <h3><span class="num">2</span> <span data-i18n="c2.t">Bilingual intake summaries</span></h3>
+            <p data-i18n="c2.d">Staff quickly see the person's own words and a reason-by-reason summary, ready for review.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-proto" data-i18n="status.proto">Prototype</span>
+            <h3><span class="num">3</span> <span data-i18n="c3.t">Priority view</span></h3>
+            <p data-i18n="c3.d">The most urgent requests are seen first. Staff make every decision.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-dev" data-i18n="status.dev">In development</span>
+            <h3><span class="num">4</span> <span data-i18n="c4.t">Clinic-made referrals to verified openings</span></h3>
+            <p data-i18n="c4.d">Matched on language, dialect, culture, needs and verified openings. Once the receiving clinic confirms, we contact the person and book the visit. If a referral falls through, it is re-routed.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-dev" data-i18n="status.dev">In development</span>
+            <h3><span class="num">5</span> <span data-i18n="c5.t">Follow-up with an owner</span></h3>
+            <p data-i18n="c5.d">Every request has an owner, a next-contact date and reminders until the person sees a therapist.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-plan" data-i18n="status.plan">Planned</span>
+            <h3><span class="num">6</span> <span data-i18n="c6.t">Feedback and re-matching</span></h3>
+            <p data-i18n="c6.d">Regular feedback after matching: ratings, what is working and what is not, and whether the person wants to switch therapists and why, with re-matching when needed.</p>
+          </article>
+        </div>
+        <p class="note" data-i18n="product.note">Our prototype runs on synthetic data. We have not yet piloted with a clinic, and our intake content has not yet been reviewed by licensed clinicians.</p>
+      </div>
+    </section>
+
+    <!-- How a referral works -->
+    <section class="section section-alt" id="how">
+      <div class="wrap">
+        <h2 data-i18n="how.h">How a referral works</h2>
+        <ol class="flow" aria-label="Referral flow, six steps">
+          <li class="flow-step">
+            <span class="flow-num">1</span>
+            <h3 data-i18n="s1.t">One call</h3>
+            <p data-i18n="s1.d">By voice or text, in English, Chinese or Korean.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">2</span>
+            <h3 data-i18n="s2.t">AI front desk &amp; bilingual intake</h3>
+            <p data-i18n="s2.d">Information is gathered once. Any sign of crisis goes to staff immediately.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">3</span>
+            <h3 data-i18n="s3.t">Staff review &amp; priority</h3>
+            <p data-i18n="s3.d">The most urgent requests are seen first. People decide.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">4</span>
+            <h3 data-i18n="s4.t">Clinic-made referral to a verified opening</h3>
+            <p data-i18n="s4.d">The receiving clinic confirms it can take the person.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">5</span>
+            <h3 data-i18n="s5.t">Follow-up until the first session</h3>
+            <p data-i18n="s5.d">An owner and a next-contact date at every step.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">6</span>
+            <h3 data-i18n="s6.t">Feedback &amp; re-matching</h3>
+            <p data-i18n="s6.d">If the fit isn't right, we help find a better one.</p>
+          </li>
+        </ol>
+        <p class="note" data-i18n="how.note">Clinics share open capacity, not patient records. Licensed clinicians make every clinical decision.</p>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="section" id="why">
+      <div class="wrap">
+        <h2 data-i18n="why.h">Why Ansim Health</h2>
+        <div class="why">
+          <div>
+            <h3 data-i18n="w1.t">Mental-health-only FDE, with reusable templates</h3>
+            <p data-i18n="w1.d">A forward-deployed engineer (FDE) connects your EHR and moves repetitive work to AI. General healthcare FDE is costly because every clinic differs. Mental health workflows are similar enough to become reusable templates, so each deployment gets faster and cheaper.</p>
+          </div>
+          <div>
+            <h3 data-i18n="w2.t">A neutral, consent-based network</h3>
+            <p data-i18n="w2.d">Clinics share open capacity, not patient records. Each clinic that joins makes referrals faster for every member. We never run our own clinic, so we never compete with you.</p>
+          </div>
+          <div>
+            <h3 data-i18n="w3.t">Clearing ghost listings</h3>
+            <p data-i18n="w3.d">Clinics that closed, stopped taking an insurance plan or never answer the phone still show up in directories. AI and our FDEs keep verifying this information, so every referral is based on a real opening.</p>
+          </div>
+          <div>
+            <h3 data-i18n="w4.t">Designed for language and culture</h3>
+            <p data-i18n="w4.d">Our intake draws on Motivational Interviewing (MI) and Trauma-Informed Care (TIC), and is built for people who speak English, Chinese or Korean.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="section section-alt" id="roadmap">
+      <div class="wrap">
+        <h2 data-i18n="roadmap.h">Roadmap</h2>
+        <ol class="roadmap">
+          <li>
+            <p class="phase" data-i18n="r1.p">Phase 1</p>
+            <h3 data-i18n="r1.t">AI efficiency for clinics</h3>
+            <p data-i18n="r1.d">AI front desk, scheduling, intake and bilingual summaries.</p>
+          </li>
+          <li>
+            <p class="phase" data-i18n="r2.p">Phase 2</p>
+            <h3 data-i18n="r2.t">Cross-clinic referral network</h3>
+            <p data-i18n="r2.d">Referrals to verified openings, follow-up and feedback, clinically supervised peer support while people wait, and telehealth matching with New York-licensed, Asian-language therapists.</p>
+          </li>
+          <li>
+            <p class="phase" data-i18n="r3.p">Phase 3</p>
+            <h3 data-i18n="r3.t">A find-a-therapist app for patients</h3>
+            <p data-i18n="r3.d">Search by insurance, language and verified openings. Non-emergency only: anyone in crisis is always routed to 988.</p>
+          </li>
+          <li class="roadmap-long">
+            <p class="phase" data-i18n="r4.p">Long term</p>
+            <h3 data-i18n="r4.t">More languages, and giving back</h3>
+            <p data-i18n="r4.d">Once we are consistently profitable, we plan to use part of our profit to fund therapy for uninsured and low-income people in crisis.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section" id="team">
+      <div class="wrap">
+        <h2 data-i18n="team.h">Team</h2>
+        <p class="section-lede" data-i18n="team.lede">Two co-founders with backgrounds in AI product, software engineering and psychology.</p>
+        <div class="team">
+          <article class="person">
+            <h3>Shawn</h3>
+            <p class="role" data-i18n="t1.role">Co-Founder &amp; CEO</p>
+            <p data-i18n="t1.d">M.S. in Software Engineering. Former AI product manager at an AI mental health startup. Certificates in Motivational Interviewing (MI) and Trauma-Informed Care (TIC).</p>
+          </article>
+          <article class="person">
+            <h3 data-i18n="t2.name">Co-Founder &amp; CTO</h3>
+            <p class="role" data-i18n="t2.role">Technology</p>
+            <p data-i18n="t2.d">B.A. in Psychology. Former iOS engineer at Goldman Sachs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design partner -->
+    <section class="section partner" id="partner">
+      <div class="wrap partner-inner">
+        <h2 data-i18n="partner.h">For clinics: become a design partner</h2>
+        <p data-i18n="partner.p">Do you lead a New York mental health clinic or organization serving Asian communities? We are looking for design partners to shape Ansim Health with us. Tell us where requests get stuck today: phones, intake, waitlists or referrals.</p>
+        <a class="btn btn-light" href="mailto:shawn.bi@pursuit.org?subject=Design%20partner%20%E2%80%93%20Ansim%20Health" data-i18n="partner.cta">Email us</a>
+        <p class="partner-mail"><a href="mailto:shawn.bi@pursuit.org">shawn.bi@pursuit.org</a></p>
+        <p class="partner-small" data-i18n="partner.small">Please don't include any patient information in your email.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <h2 class="footer-h" data-i18n="foot.src">Sources</h2>
+      <ol class="sources">
+        <li id="src-1"><span data-i18n="foot.s1">About 1% of U.S. psychologists can provide services in Chinese (American Psychological Association data), reported by</span> <a href="https://cronkitenews.azpbs.org/?p=93693" rel="noopener">Cronkite News</a>.</li>
+        <li id="src-2"><span data-i18n="foot.s2">In 2024, 5.6% of U.S. mental health facilities offered services in any Asian language:</span> <a href="https://www.rand.org/pubs/external_publications/EP71104.html" rel="noopener">RAND Corporation</a>.</li>
+        <li id="src-3"><span data-i18n="foot.s3">New York State Office of the Attorney General (2023). Of 396 in-network mental health providers called across 13 health plans, 86% were “ghosts”: unreachable, not in network, or not accepting new patients.</span> <a href="https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf" rel="noopener" data-i18n="foot.s3a">Report (PDF)</a> · <a href="https://ag.ny.gov/press-release/2023/attorney-general-james-uncovers-major-problems-accessing-mental-health-care" rel="noopener" data-i18n="foot.s3b">Press release</a></li>
+      </ol>
+      <p class="disclaimer" data-i18n="foot.disc">Ansim Health does not provide medical care or crisis services. Licensed clinicians make all clinical decisions.</p>
+      <p class="disclaimer" data-i18n="foot.crisis">In crisis? Call or text 988. In immediate danger, call 911.</p>
+      <p class="copy">© 2026 Ansim Health · <a href="mailto:shawn.bi@pursuit.org">shawn.bi@pursuit.org</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
